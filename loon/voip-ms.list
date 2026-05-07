@@ -1,0 +1,15 @@
+# Loon rule set for VoIP.ms / Acrobits Groundwire
+# Use with: RULE-SET,https://raw.githubusercontent.com/Mars-hits-Earth/huoxingzhuangdiqiu/main/loon/voip-ms.list,PROXY
+
+# VoIP.ms account portal and SIP hostnames
+DOMAIN-SUFFIX,voip.ms
+
+# VoIP.ms SIP/RTP server range from official server list
+IP-CIDR,208.100.60.0/24,no-resolve
+
+# Acrobits / Groundwire / SIPIS push services
+DOMAIN-SUFFIX,sipis.com
+DOMAIN-SUFFIX,acrobits.cz
+DOMAIN-SUFFIX,acrobits.net
+DOMAIN,all.sipis.acrobits.cz
+DOMAIN,reg.acrobits.cz
