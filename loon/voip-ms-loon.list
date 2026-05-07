@@ -1,0 +1,7 @@
+DOMAIN-SUFFIX,voip.ms
+IP-CIDR,208.100.60.0/24,no-resolve
+DOMAIN-SUFFIX,sipis.com
+DOMAIN-SUFFIX,acrobits.cz
+DOMAIN-SUFFIX,acrobits.net
+DOMAIN,all.sipis.acrobits.cz
+DOMAIN,reg.acrobits.cz
